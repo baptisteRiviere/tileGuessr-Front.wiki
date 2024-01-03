@@ -24,12 +24,12 @@ npm i
 
 To build the project use:
 ````bash
-npm build
+npm run build
 ````
 
 To launch the project use:
 ````bash
-npm start
+npm run start
 ````
 
 The project is then available on [http://localhost:4200](http://localhost:4200/welcome).
